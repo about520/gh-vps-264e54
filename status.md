@@ -1,7 +1,7 @@
 # Windows 白嫖机
 
 - RDP 地址: 
-bore.pub:20342
+bore.pub:32759
 - 用户名: 
 runnervmop6rv
 \runneradmin
@@ -18,5 +18,5 @@ ui=True | langpack=True | ime=True | note=中文语言包已装上，桌面外�
 - RDP 服务: 
 Running
 - 时间: 
-2026-11-28 13:55:00
+2026-11-28 16:10:48
  UTC
